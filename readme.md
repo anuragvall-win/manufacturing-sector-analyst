@@ -6,7 +6,7 @@ Enter a manufacturing sector, your budget, and timeline — the tool produces a 
 
 ## Why I Built This
 
-I am a passionate about starting my own business in manufacturing industry in India. I needed a direction to get started towards and I wanted to build a tool using AI to generate reports regarding different sectors in the manufacturing industry. I added features such as budget feasibility, risks, barriers to entry etc which make it easier to assess a sector. There's an option to download the reports in a document format which will be useful for someone looking to explore this industry.
+My interest in building a manufacturing business in India motivated me to develop an AI-powered tool that generates sector-specific feasibility reports. Each report evaluates investment requirements, market risks, barriers to entry, implementation timelines, regulatory certifications, and other key factors required to make informed investment decisions. Reports can also be downloaded for future reference.
 
 ## What It Does
 
