@@ -61,8 +61,7 @@ The system prompt defines 8 analysis sections and instructs Claude to tailor its
 - **Defensive input handling** — strips non-numeric characters from timeline input
 
 ## What I Learned
-
-I learnt that the system prompt we design enables us to get a relavant and superior output which enables us to derive key insights which are actionable in the real world.
+I learned how critical system prompts are when building AI applications. The quality of the system prompt largely determines the quality of the output. Since actionable insights depend on high-quality outputs, prompt design becomes one of the most important parts of the development process.
 
 ## Future Improvements
 
