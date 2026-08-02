@@ -35,7 +35,7 @@ My interest in building a manufacturing business in India motivated me to develo
 
 1. Clone this repository:
 ```bash
-   git clone https://github.com/YOUR_USERNAME/manufacturing-sector-analyst.git
+   git clone https://github.com/anuragvall-win/manufacturing-sector-analyst.git
    cd manufacturing-sector-analyst
 ```
 
